@@ -1,7 +1,0 @@
-Instructions for using the node.js based server (advanced method: this section assumes you are familiar with node.js and have a working installation). The latest version of server.js has been tested with node 0.6.4.
-
-1. The server code depends on 2 node modules: [node-serialport](https://github.com/voodootikigod/node-serialport) and [socket.io](https://github.com/LearnBoost/socket.io). Navigate to Arduino-JS/server/ then install each module.
-2. Open Arduino-JS/server/server.js and replace the serial port string on line 31 with the serial port of your connected Arduino board (see step 3 above).
-3. Navigate to the server directory of Arduino-JS and run via the following command in your terminal: node server.js
-4. Verify that the server is running, you should see "info - socket.io started" in your terminal. If not make sure you have installed Node.js correctly (read the Node.js wiki) and entered the serial port for your Arduino in the server.js file.
-5. Open an example html file directly in Chrome, Firefox or Safari and view the console (in Chrome: View -> Developer -> Developer Tools). You can also load the application by typing the url in the browser 'http://localhost:8080/examples/filename.html"
