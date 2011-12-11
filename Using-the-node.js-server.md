@@ -1,4 +1,4 @@
-A node.JS (and [socket.io](https://github.com/LearnBoost/socket.io)) based server (providing http and websockets) is also included with Arduino-JS. This server provides fallbacks to Flash and xhr-polling in the case that a browser does not support native websockets. It may also be more convenient for users who want to modify the server.
+A node.JS-based server is also included with Arduino-JS. This server provides fallbacks to Flash and xhr-polling (via [socket.io](https://github.com/LearnBoost/socket.io)) in the case that a browser does not support native websockets. It may also be more convenient for users who want to modify the server.
 
 The following instructions assume you're familiar with node.JS and installing npm modules. If you're not familiar with node, please see the [node.JS home page](http://nodejs.org/) for information.
 
