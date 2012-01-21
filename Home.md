@@ -1,2 +1,2 @@
 ## Main Pages
-* [Using the node.js server](https://github.com/soundanalogous/Arduino-JS/wiki/Using-the-node.js-server)
+* [Using the node.js server](https://github.com/soundanalogous/Breakout/wiki/Using-the-node.js-server)
