@@ -2,7 +2,7 @@ A node.JS-based server is also included with Breakout. This server provides fall
 
 The following instructions assume you're familiar with node.JS and installing npm modules. If you're not familiar with node, please see the [node.JS home page](http://nodejs.org/) for information.
 
-The latest version of server.js has been tested successfully with node 0.6.4 in mac OSX Lion and Snow Leopard. It is not currently supported for Windows (support will be added once the node-serialport module is working in Windows - see this thread: (https://github.com/voodootikigod/node-serialport/issues/24#issuecomment-3474419). I have not yet tested under Linux.
+The latest version of server.js has been tested successfully with node 0.6.4 in mac OSX Lion and Snow Leopard. It is not currently supported for Windows (support will be added once the node-serialport module is working in Windows - see this thread: https://github.com/voodootikigod/node-serialport/issues/24#issuecomment-3474419. I have not yet tested under Linux.
 
 The server code depends on 2 node modules: [node-serialport](https://github.com/voodootikigod/node-serialport) and [socket.io](https://github.com/LearnBoost/socket.io). Navigate to Breakout/server/ then install each module.
 
