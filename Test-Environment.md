@@ -1,9 +1,9 @@
 Tested boards (running StandardFirmata from Firmata -> Examples in Arduino 1.0):
 
-- Arduino UNO, Arduino NG
-- Teensy 2.0
-- Arduino FIO (including XBee wireless link to computer)
-- Arduino Mega
+* Arduino UNO, Arduino NG
+* Teensy 2.0
+* Arduino FIO (including XBee wireless link to computer)
+* Arduino Mega
 
 The following boards should also work (I just don't have them to confirm):
 
