@@ -12,4 +12,4 @@ The server code depends on 2 node modules: [node-serialport](https://github.com/
 4. Verify that the server is running, you should see "info - socket.io started" in your terminal. If not make sure you have installed Node.js correctly (read the [Node.js wiki](https://github.com/joyent/node/wiki)) and entered the serial port for your Arduino in the server.js file.
 5. Load an example in your browser: "http://localhost:8080/examples/testing/hello_world_node.html"
 
-To run any additional example files with the node server, add socket.io.js before the Breakout.js script, make sure the network port in the IOBoard constructor is 8080 or any other value you set in the server.js file, and set the 3rd parameter of the IOBoard constructor to true. See lines 18 and 39 in hello_world_node.html for an example.
+To run any additional example files with the node server, add socket.io.js before the Breakout.js script in the example file. Make sure the network port in the IOBoard constructor is 8080 or any other value you set in the server.js file, and set the 3rd parameter of the IOBoard constructor to true. See lines 18 and 39 in hello_world_node.html for an example.
