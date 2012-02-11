@@ -4,7 +4,7 @@
 * Arduino FIO (including XBee wireless link to computer)
 * Arduino Mega
 
-## The following boards should also work (I just don't have them to confirm):
+### The following boards should also work (I just don't have them to confirm):
 * Teensy 1.0
 * Teensy++ 1.0 and 2.0
 * Sanguino
