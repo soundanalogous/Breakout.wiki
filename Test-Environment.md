@@ -1,4 +1,4 @@
-## Tested boards:
+# Tested boards:
 * Arduino UNO, Arduino NG
 * Teensy 2.0
 * Arduino FIO (including XBee wireless link to computer)
