@@ -1,4 +1,4 @@
-A node.JS-based server is also included with Breakout. This server provides fallbacks to Flash and xhr-polling (via [socket.io](https://github.com/LearnBoost/socket.io)) in the case that a browser does not support native websockets. It may also be more convenient for users who want to modify the server.
+A node.JS-based server is also included with Breakout. In addition to native websockets, this server provides fallbacks to Flash and xhr-polling (via [socket.io](https://github.com/LearnBoost/socket.io)) in the case that a browser does not support native websockets. It may also be more convenient for users who want to modify the server.
 
 The following instructions assume you're familiar with node.JS and installing npm modules. If you're not familiar with node, please see the [node.JS home page](http://nodejs.org/) for information.
 
@@ -10,6 +10,6 @@ The server code depends on 2 node modules: [node-serialport](https://github.com/
 2. Open Breakout/node_server/server.js and replace the serial port string on line 30 with the serial port of your connected Arduino board (you can get in osx by typing: ls /dev/tty.* in the terminal, or you can get it from the Arduino IDE under Tools -> Serial Port).
 3. Navigate to Breakout/server/node_server/ and run the following command in your terminal: node server.js
 4. Verify that the server is running, you should see "info - socket.io started" in your terminal. If not make sure you have installed Node.js correctly (read the [Node.js wiki](https://github.com/joyent/node/wiki)) and entered the serial port for your Arduino in the server.js file.
-5. Load an example in your browser: "http://localhost:8080/examples/testing/hello_world_node.html"
+5. Load an example in your browser: "http://localhost:8080/examples/getting_started/hello_world_node.html"
 
-To run any additional example files with the node server, add socket.io.js before the Breakout.js script in the example file. Make sure the network port in the IOBoard constructor is 8080 or any other value you set in the server.js file, and set the 3rd parameter of the IOBoard constructor to true. See lines 18 and 39 in hello_world_node.html for an example.
+To run any additional example files with the node server, add socket.io.js before the Breakout.js script in the example file. Make sure the network port in the IOBoard constructor is 8080 or any other value you set in the server.js file, and set the 3rd parameter of the IOBoard constructor to true. See lines 18 and 40 in hello_world_node.html for an example.
