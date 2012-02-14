@@ -1,9 +1,9 @@
 ### Tested I/O boards:
 * Arduino UNO
-* Teensy 2.0 (programmed from Arduino IDE)
 * Arduino FIO (including XBee wireless link to computer)
 * Arduino Mega 2560
 * Arduino NG (works, but recommend Diecimila or newer)
+* Teensy 2.0 (programmed from Arduino IDE)
 
 ### The following boards should also work (I just don't have them to confirm):
 * Teensy 1.0
