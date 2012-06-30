@@ -4,3 +4,4 @@
 * [Using Custom Firmware with Breakout](https://github.com/soundanalogous/Breakout/wiki/Using-Custom-Firmware-with-Breakout)
 * [Using Breakout Server](http://breakoutjs.com/?page_id=136)
 * [Known Issues and Limitations](https://github.com/soundanalogous/Breakout/wiki/Known-Issues-and-Limitations)
+* [Updating Firmata](https://github.com/soundanalogous/Breakout/wiki/Updating-Firmata-in-Arduino)
