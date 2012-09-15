@@ -4,7 +4,7 @@ The following instructions assume you're familiar with node.JS and installing np
 
 The latest version of server.js has been tested successfully with node 0.6.4 in mac OSX Lion and Snow Leopard. It is not currently supported for Windows (support will be added once the node-serialport module is working in Windows - see this thread: https://github.com/voodootikigod/node-serialport/issues/24#issuecomment-3474419. I have not yet tested under Linux.
 
-The server code depends on 2 node modules: [node-serialport](https://github.com/voodootikigod/node-serialport) and [socket.io](https://github.com/LearnBoost/socket.io). Navigate to Breakout/node_server/ then install each module.
+The server code depends on 3 node modules: [node-serialport](https://github.com/voodootikigod/node-serialport), [socket.io](https://github.com/LearnBoost/socket.io) and [commander](https://github.com/visionmedia/commander.js). Navigate to Breakout/node_server/ then install each module.
 
 1. Wire some hardware components to your Arduino (see schematics included with the examples), open Arduino 1.0 and load StandardFirmata (File -> Examples -> Firmata -> StandardFirmata).
 2. Open Breakout/node_server/server.js and replace the serial port string on line 30 with the serial port of your connected Arduino board (you can get in osx by typing: ls /dev/tty.* in the terminal, or you can get it from the Arduino IDE under Tools -> Serial Port).
