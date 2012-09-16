@@ -4,7 +4,11 @@ The following instructions assume you're familiar with node.JS and installing np
 
 The latest version of server.js has been tested successfully with node 0.8.6 in mac OSX Lion and Snow Leopard. I have not yet tested under Linux or Windows.
 
-The server code depends on 4 node modules: [node-serialport](https://github.com/voodootikigod/node-serialport), [socket.io](https://github.com/LearnBoost/socket.io), [express](https://github.com/visionmedia/express) and [commander](https://github.com/visionmedia/commander.js). Navigate to Breakout/node_server/ then install each module.
+The server code depends on 4 node modules: [node-serialport](https://github.com/voodootikigod/node-serialport), [socket.io](https://github.com/LearnBoost/socket.io), [express](https://github.com/visionmedia/express) and [commander](https://github.com/visionmedia/commander.js). Navigate to Breakout/node_server/ then install each module:
+`npm install express
+ npm install socket.io
+ npm install serialport
+ npm install commander`
 
 1. Wire some hardware components to your Arduino see [schematics](http://breakoutjs.com/examples/schematics.pdf) included with the examples, open Arduino (1.0 or higher) and load StandardFirmata (File -> Examples -> Firmata -> StandardFirmata).
 2. Navigate to Breakout/node_server/ and run `node server.js --help` to view the command line options.
