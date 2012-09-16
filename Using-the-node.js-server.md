@@ -15,4 +15,4 @@ The server code depends on 4 node modules: [node-serialport](https://github.com/
 
 To run any additional example files with the node server, include `<script src="../../socket.io/socket.io.js"></script>` before the Breakout.js script in the example file. Make sure the network port in the IOBoard constructor is 8887 or any other value you set in the server.js file. See lines 58 and 76 in hello_world_node.html for an example.
 
-If you're looking for a lightweight, pure node.js implementation for Arduino, please see [this project](https://github.com/jgautier/firmata).
+If you're looking for a pure node.js implementation for Arduino, please see [firmata](https://github.com/jgautier/firmata) and [johnny-five](https://github.com/rwldrn/johnny-five).
