@@ -7,11 +7,12 @@ The latest version of server.js has been tested successfully with node 0.8.6 in 
 The server code depends on 4 node modules: [node-serialport](https://github.com/voodootikigod/node-serialport), [socket.io](https://github.com/LearnBoost/socket.io), [express](https://github.com/visionmedia/express) and [commander](https://github.com/visionmedia/commander.js). Navigate to Breakout/node_server/ then install each module.
 
 1. Wire some hardware components to your Arduino see [schematics](http://breakoutjs.com/examples/schematics.pdf) included with the examples, open Arduino (1.0 or higher) and load StandardFirmata (File -> Examples -> Firmata -> StandardFirmata).
-2. Open Breakout/node_server/server.js and replace the serial port string on line 30 with the serial port of your connected Arduino board (you can get in osx by typing: ls /dev/tty.* in the terminal, or you can get it from the Arduino IDE under Tools -> Serial Port).
-3. Navigate to Breakout/server/node_server/ and run the following command in your terminal: node server.js
-4. Verify that the server is running, you should see "info - socket.io started" in your terminal. If not make sure you have installed Node.js correctly (read the [Node.js wiki](https://github.com/joyent/node/wiki)) and entered the serial port for your Arduino in the server.js file.
-5. Load an example in your browser: "http://localhost:8887/examples/getting_started/hello_world_node.html"
+2. Navigate to Breakout/node_server/ and run `node server.js --help` to view the command line options.
+3. The default serial port is /dev/tty.usbmodemfd121 if your Arduino board is connected to different port (get this by typing: `ls /dev/tty.*` in the terminal in OS X, or get it from the Arduino IDE under Tools -> Serial Port) you can add the command line argument: `-p /dev/tty.usbmodemfd131` (or whatever your unique port is). To permanently change the default port, modify line 20 in the server.js file.
+4. Run `node server.js` (plus any optional command line arguments) to start the server.
+5. Verify that the server is running, you should see "info - socket.io started  Server is runnint at: http://localhost:8887 -> CTRL + C to shutdown" in your terminal. If not make sure your arduino board is connected and that you have installed Node.js correctly (read the [Node.js wiki](https://github.com/joyent/node/wiki)) and entered the serial port for your Arduino in the server.js file or passed it in via the -p option when starting up the server.
+6. Load an example in your browser: "http://localhost:8887/examples/getting_started/hello_world_node.html"
 
-To run any additional example files with the node server, include `<script src="../../socket.io/socket.io.js"></script>`socket.io.js before the Breakout.js script in the example file. Make sure the network port in the IOBoard constructor is 8887 or any other value you set in the server.js file. See lines 58 and 76 in hello_world_node.html for an example.
+To run any additional example files with the node server, include `<script src="../../socket.io/socket.io.js"></script>` before the Breakout.js script in the example file. Make sure the network port in the IOBoard constructor is 8887 or any other value you set in the server.js file. See lines 58 and 76 in hello_world_node.html for an example.
 
 If you're looking for a lightweight, pure node.js implementation for Arduino, please see [this project](https://github.com/jgautier/firmata).
