@@ -6,6 +6,8 @@ The latest version of server.js has been tested successfully with node 0.8.6 in 
 
 The server code depends on 4 node modules: [node-serialport](https://github.com/voodootikigod/node-serialport), [socket.io](https://github.com/LearnBoost/socket.io), [express](https://github.com/visionmedia/express) and [commander](https://github.com/visionmedia/commander.js). Navigate to Breakout/node_server/ then install the modules: `npm install serialport socket.io express commander`
 
+You can alternatively install the breakout-server npm package: `npm install breakout-server` This will install server.js and the 4 dependencies. Keep in mind that this is a script, not a library so don't install it globally. It's also probably more helpful for people starting a new Breakout project from scratch.
+
 1. Wire some hardware components to your Arduino see [schematics](http://breakoutjs.com/examples/schematics.pdf) included with the examples, open Arduino (1.0 or higher) and load StandardFirmata (File -> Examples -> Firmata -> StandardFirmata).
 2. Navigate to `Breakout/node_server/` and run `node server.js --help` to view the command line options.
 3. The default serial port is /dev/tty.usbmodemfd121 if your Arduino board is connected to different port (get this by typing: `ls /dev/tty.*` in the terminal in OS X, or get it from the Arduino IDE under Tools -> Serial Port) you can add the command line argument: `-p /dev/tty.usbmodemfd131` (or whatever your unique port is). To permanently change the default port, modify line 20 in the server.js file.
