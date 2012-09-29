@@ -11,7 +11,7 @@ You can alternatively install the breakout-server npm package: `npm install brea
 1. Wire some hardware components to your Arduino see [schematics](http://breakoutjs.com/examples/schematics.pdf) included with the examples, open Arduino (1.0 or higher) and load StandardFirmata (File -> Examples -> Firmata -> StandardFirmata).
 2. Navigate to `Breakout/node_server/` and run `node server.js --help` to view the command line options.
 3. The default serial port is /dev/tty.usbmodemfd121 if your Arduino board is connected to different port (get this by typing: `ls /dev/tty.*` in the terminal in OS X, or get it from the Arduino IDE under Tools -> Serial Port) you can add the command line argument: `-p /dev/tty.usbmodemfd131` (or whatever your unique port is). To permanently change the default port, modify line 20 in the server.js file.
-4. Run `node server.js` (plus any optional command line arguments) to start the server.
+4. Run `node server.js` (plus any optional command line arguments) to start the server. If you are trying to run an example, then use `node server.js -d ../` to set the path to the Breakout root directory.
 5. Verify that the server is running, you should see "info - socket.io started  Server is runnint at: http://localhost:8887 -> CTRL + C to shutdown" in your terminal. If not make sure your arduino board is connected and that you have installed Node.js correctly (read the [Node.js wiki](https://github.com/joyent/node/wiki)) and entered the serial port for your Arduino in the server.js file or passed it in via the -p option when starting up the server.
 6. Load an example in your browser: [http://localhost:8887/examples/getting_started/hello_world_node.html](http://localhost:8887/examples/getting_started/hello_world_node.html)
 
