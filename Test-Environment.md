@@ -18,7 +18,8 @@
 * Android 4.0, 3.1 and 2.3.3 (using Firefox 8 browser in Andriod or Chrome Beta in Android 4.0). Native Android browser does not yet support websockets (you can use the node.js-based server and socket.io will use Flash or xhr polling but it's slow compared to native websockets).
 
 ### Tested browsers:
-* Google Chrome 14 - 17
-* Safari 5 (desktop and mobile)
-* Firefox 7 - 9 (desktop and mobile)
+* Google Chrome 14 - 23
+* Safari 5 - 6
+* Firefox 11 - 17
+* Opera 12
 * Chrome Beta for Android (Android 4.0)
