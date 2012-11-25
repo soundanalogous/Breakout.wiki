@@ -4,7 +4,7 @@ The following instructions assume you're familiar with node.JS and installing np
 
 The latest version of server.js has been tested successfully with node 0.8.6 in mac OSX Lion and Snow Leopard. I have not yet tested under Linux or Windows.
 
-Navigate to Breakout/node_server/ and type: npm install to install the dependencies.
+Navigate to Breakout/node_server/ and type: `npm install` to install the dependencies.
 
 Windows users, refer to the [readme](https://github.com/voodootikigod/node-serialport) for node serialport before installing. I have not had any luck getting node serialport to work in Windows 7 (but that does not mean all hope is lost).
 
