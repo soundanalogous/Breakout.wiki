@@ -1,14 +1,14 @@
 A node.JS-based server is also included with Breakout. In addition to native websockets, this server provides fallbacks to Flash and xhr-polling (via [socket.io](https://github.com/LearnBoost/socket.io)) in the case that a browser does not support native websockets. It may also be more convenient for users who want to modify the server.
 
-The following instructions assume you're familiar with node.JS and installing npm modules. If you're not familiar with node, please see the [node.JS home page](http://nodejs.org/) for information.
-
-The latest version of server.js has been tested successfully with node 0.8.6 in mac OSX Lion and Snow Leopard. I have not yet tested under Linux or Windows.
+## To Install
 
 Navigate to Breakout/node_server/ and type: `npm install` to install the dependencies.
 
 Windows users, refer to the [readme](https://github.com/voodootikigod/node-serialport) for node serialport before installing. I have not had any luck getting node serialport to work in Windows 7 (but that does not mean all hope is lost).
 
 You can alternatively install the breakout-server npm package: `npm install breakout-server` from outside of the Breakout directory (for example to create a new project). This will install server.js and the 4 dependencies. Keep in mind that this is a script, not a library so don't install it globally. It's also probably more helpful for people starting a new Breakout project from scratch.
+
+## To Run
 
 1. Wire some hardware components to your Arduino see [schematics](http://breakoutjs.com/examples/schematics.pdf)
 2. Navigate to `Breakout/firmata/AdvancedFirmata` and open AdvancedFirmata.ino in the Arduino IDE (1.0 or higher). Compile and upload the to your board.
