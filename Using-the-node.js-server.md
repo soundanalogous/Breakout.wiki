@@ -2,7 +2,7 @@ A node.JS-based server is also included with Breakout.
 
 ## To Install
 
-Navigate to Breakout/node_server/ and type: `npm install` to install the dependencies.
+Navigate to `Breakout/node_server/` and type: `npm install` to install the dependencies.
 
 Windows users, refer to the [readme](https://github.com/voodootikigod/node-serialport) for node-serialport before installing. I have not had any luck getting node-serialport to work in Windows 7 (but that does not mean all hope is lost).
 
@@ -16,7 +16,7 @@ You can alternatively install the breakout-server npm package: `npm install brea
 4. The default serial port is /dev/tty.usbmodemfd121 if your Arduino board is connected to different port (get this by typing: `ls /dev/tty.*` in the terminal in OS X, or get it from the Arduino IDE under Tools -> Serial Port) you can add the command line argument: `-p /dev/tty.usbmodemfd131` (or whatever your unique port is). To permanently change the default port, modify line 20 in the server.js file.
 5. Run `node server.js` (plus any optional command line arguments) to start the server. If you are trying to run an example, then use `node server.js -d ../` to set the path to the Breakout root directory.
 6. Verify that the server is running, you should see "info - socket.io started  Server is runnint at: http://localhost:8887 -> CTRL + C to shutdown" in your terminal.
-7. Load an example in your browser: [http://localhost:8887/examples/getting_started/hello_world.html](http://localhost:8887/examples/getting_started/hello_world_node.html)
+7. Load an example in your browser: [http://localhost:8887/examples/getting_started/hello_world.html](http://localhost:8887/examples/getting_started/hello_world.html)
 
 To run any additional example files with the node server, include `<script src="../../socket.io/socket.io.js"></script>` before the Breakout.js script in the example file (the path should be relative to the root web directory, which is either the location of server.js or an alternate location that you specify with the -d command line option when running server.js). The socket.io.js file is included automatically by the server so you do not need to include it separately in your project (unless you are hosting your static files on a separate server, in which case you can get the socket.io client library here: [https://github.com/LearnBoost/socket.io-client](https://github.com/LearnBoost/socket.io-client)). Make sure the network port in the IOBoard constructor is 8887 or any other value you set in the server.js file.
 
